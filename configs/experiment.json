@@ -1,5 +1,5 @@
 {
-  "dataset_root": "/home/sadia/datasets/NWPU-RESISC45",
+  "dataset_root": "data/NWPU-RESISC45",
   "model": "vit_base_patch16_224.augreg_in1k",
   "split_seed": 2026,
   "seeds": [0, 1, 2],

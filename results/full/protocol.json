@@ -1,7 +1,7 @@
 {
   "mode": "full",
   "config": {
-    "dataset_root": "/home/sadia/datasets/NWPU-RESISC45",
+    "dataset_root": "<external NWPU-RESISC45 root; local path redacted>",
     "model": "vit_base_patch16_224.augreg_in1k",
     "split_seed": 2026,
     "seeds": [

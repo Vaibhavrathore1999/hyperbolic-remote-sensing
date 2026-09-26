@@ -1,9 +1,0 @@
-geometry,dim,curvature,learnable,metric,n,mean,std
-euclidean,32,1.0,False,mean_epoch_seconds,3,0.09405308018128071,0.06123817608908032
-euclidean,32,1.0,False,total_seconds,3,1.0591611030201118,0.6283328737502759
-euclidean,32,1.0,False,peak_gpu_bytes,3,84441600.0,0.0
-euclidean,32,1.0,False,last_train_clip_fraction,3,0.0,0.0
-hyperbolic,32,1.0,False,mean_epoch_seconds,3,0.16865163060526048,0.11404854645295653
-hyperbolic,32,1.0,False,total_seconds,3,2.1270640871177116,1.6410794954137997
-hyperbolic,32,1.0,False,peak_gpu_bytes,3,86437376.0,0.0
-hyperbolic,32,1.0,False,last_train_clip_fraction,3,1.0,0.0

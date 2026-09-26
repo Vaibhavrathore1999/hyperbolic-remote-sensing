@@ -1,5 +1,0 @@
-Comparison,Geometry,Dimension,"Epoch s, mean ± SD","30-epoch run s, mean ± SD","Retrieval s, mean ± SD","Peak allocated MiB, mean ± SD"
-Equal width,euclidean,128,0.3166 ± 0.0118,10.2579 ± 0.3962,0.4473 ± 0.0484,162.651 ± 0.000
-Equal width,hyperbolic,128,0.6310 ± 0.0087,21.0892 ± 0.3922,1.1324 ± 0.1348,164.491 ± 0.000
-Independent,euclidean,128,0.3166 ± 0.0118,10.2579 ± 0.3962,0.4142 ± 0.0848,162.651 ± 0.000
-Independent,hyperbolic,64,0.6210 ± 0.0210,20.6915 ± 0.7068,1.1071 ± 0.1784,163.167 ± 0.000

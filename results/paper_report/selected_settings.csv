@@ -1,5 +1,0 @@
-Selection,Geometry,Dimension,c,"Validation top-1 (%), mean ± SD"
-Independent,euclidean,128,—,76.7989 ± 0.0642
-Independent,hyperbolic,64,0.1,77.5450 ± 0.3180
-Equal width,euclidean,128,—,76.7989 ± 0.0642
-Equal width,hyperbolic,128,0.1,77.2063 ± 0.1657

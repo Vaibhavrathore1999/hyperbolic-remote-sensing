@@ -1,3 +1,0 @@
-geometry,dim,curvature,learnable,success_count,failure_count,val_top1_mean,val_top1_std
-euclidean,32,1.0,False,3,0,0.6192592592592593,0.0063180452256414756
-hyperbolic,32,1.0,False,3,0,0.5988888888888889,0.008388704928078583

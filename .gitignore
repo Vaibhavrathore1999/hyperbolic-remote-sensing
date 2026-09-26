@@ -13,6 +13,7 @@ paper/
 # Generated cache / runs
 cache/
 runs/
+data/
 
 # Matplotlib
 .mplconfig/

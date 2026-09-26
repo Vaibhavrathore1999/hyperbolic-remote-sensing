@@ -14,7 +14,7 @@ def build():
         md("""
 # Training the encoder from scratch: does geometry still help?
 
-This notebook reads the completed trainable-backbone experiment. It never trains or opens raw images. The protocol is in `SCRATCH_EXPERIMENT_PLAN.md`; the paper-ready interpretation is in `SCRATCH_EXPERIMENT_REPORT.md`.
+This notebook reads the completed trainable-backbone experiment. It never trains or opens raw images. The protocol is in `SCRATCH_EXPERIMENT_PLAN.md`; the paper-ready interpretation is consolidated in `README.md`.
 
 The question differs from the frozen-ViT study: can a small randomly initialized image encoder learn a useful representation jointly with cosine, flat-distance, or hyperbolic prototype supervision?
 """),

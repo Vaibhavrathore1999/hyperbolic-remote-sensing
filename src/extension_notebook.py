@@ -151,7 +151,7 @@ display(metric_table(EXT/'05_synthetic/summary.csv',
 
 The tutorial lesson is methodological: always add the flat metric limit, log clipping saturation, select on validation only, preserve null/negative outcomes, and match the geometry to the structure the task genuinely contains.
 
-For paper-ready numbers and exact claim boundaries, read `EXTENDED_EXPERIMENT_REPORT.md`. For every underlying seed, inspect `results/extensions/`.
+For paper-ready numbers and exact claim boundaries, read `README.md`. For every underlying seed, inspect `results/extensions/`.
 """)]
     return nb
 

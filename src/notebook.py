@@ -433,7 +433,7 @@ Teaching references (conceptual guidance; prose and implementation here are orig
 
 This experiment does not use ideal prototypes or a Busemann loss. Its prototypes are finite trainable points. NWPU-RESISC45 dataset reference: G. Cheng, J. Han, and X. Lu, *Remote Sensing Image Scene Classification: Benchmark and State of the Art*, Proceedings of the IEEE, 2017. The separate hierarchy source is Li et al., *Applied Sciences* 12(17):8705 (2022); it is a later author-defined grouping rather than original NWPU ground truth.
 
-Before using this in the paper: check the cited taxonomy source yourself and verify the JSON; then align the discussion with the paper's design subsection. The flat-distance attribution control, hierarchy, low-shot, long-tail, and synthetic-tree studies are complete in `notebooks/02_when_hyperbolic_helps.ipynb` and `EXTENDED_EXPERIMENT_REPORT.md`. A controlled temperature study, split resampling, and transfer to AID remain future work.
+Before using this in the paper: check the cited taxonomy source yourself and verify the JSON; then align the discussion with the paper's design subsection. The flat-distance attribution control, hierarchy, low-shot, long-tail, and synthetic-tree studies are complete in `notebooks/02_when_hyperbolic_helps.ipynb`; their expected values and claim boundaries are consolidated in `README.md`. A controlled temperature study, split resampling, and transfer to AID remain future work.
 """)
     nb = nbf.v4.new_notebook(cells=cells,metadata=dict(kernelspec=dict(display_name="Python 3 (tutorial)",language="python",name="python3"),language_info=dict(name="python",version="3.10")))
     nbf.validate(nb)

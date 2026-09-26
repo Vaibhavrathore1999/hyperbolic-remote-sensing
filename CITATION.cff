@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or its results, please cite the accompanying paper.
+title: >-
+  Hyperbolic Geometry for Remote Sensing: From Hierarchical Scene Embeddings
+  to Open-World Earth Observation
+type: software
+license: MIT
+authors:
+  - given-names: Sadia
+    family-names: Hussain
+    affiliation: Indian Institute of Technology Bombay, Mumbai, India
+  - given-names: Vaibhav
+    family-names: Rathore
+    affiliation: Indian Institute of Technology Bombay, Mumbai, India
+  - given-names: Ryan
+    family-names: Faulkenberry
+    affiliation: University of Houston, Houston, TX, USA
+  - given-names: Biplab
+    family-names: Banerjee
+    affiliation: Indian Institute of Technology Bombay, Mumbai, India
+  - given-names: Saurabh
+    family-names: Prasad
+    affiliation: University of Houston, Houston, TX, USA
+date-released: 2026-09-26
+preferred-citation:
+  type: article
+  title: >-
+    Hyperbolic Geometry for Remote Sensing: From Hierarchical Scene Embeddings
+    to Open-World Earth Observation
+  year: 2026
+  authors:
+    - given-names: Sadia
+      family-names: Hussain
+    - given-names: Vaibhav
+      family-names: Rathore
+    - given-names: Ryan
+      family-names: Faulkenberry
+    - given-names: Biplab
+      family-names: Banerjee
+    - given-names: Saurabh
+      family-names: Prasad
+  notes: >-
+    Sadia Hussain, Vaibhav Rathore, and Ryan Faulkenberry contributed equally.
+    Manuscript in preparation; update this record when publication metadata is available.

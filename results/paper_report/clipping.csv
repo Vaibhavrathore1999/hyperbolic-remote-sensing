@@ -1,5 +1,0 @@
-Comparison,Geometry,"Final training clipped (%), mean ± SD","Test clipped (%), mean ± SD"
-Equal width,euclidean,0.000000 ± 0.000000,0.000000 ± 0.000000
-Equal width,hyperbolic,100.000000 ± 0.000000,100.000000 ± 0.000000
-Independent,euclidean,0.000000 ± 0.000000,0.000000 ± 0.000000
-Independent,hyperbolic,100.000000 ± 0.000000,100.000000 ± 0.000000
