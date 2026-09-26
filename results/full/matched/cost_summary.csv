@@ -1,0 +1,7 @@
+geometry,metric,n,mean,std
+euclidean,mean_epoch_seconds,3,0.31657268044849235,0.011826442760155485
+euclidean,total_seconds,3,10.257914213463664,0.3961684264105579
+euclidean,peak_gpu_bytes,3,170551808.0,0.0
+hyperbolic,mean_epoch_seconds,3,0.6310000552485386,0.00867252525955
+hyperbolic,total_seconds,3,21.089187779774267,0.39220933488510545
+hyperbolic,peak_gpu_bytes,3,172481024.0,0.0

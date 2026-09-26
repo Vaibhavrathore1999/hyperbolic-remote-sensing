@@ -1,0 +1,23 @@
+{
+  "stage": "lowshot",
+  "cache_index_hash": "2dfa3cf6f29cb014e67d81c4d8fcd3105c92d280d5200e558e4819f5e66a7c8d",
+  "cache_reused": true,
+  "epochs": 30,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "dimension": 128,
+  "selection": "mean final-epoch validation top-1 over three seeds; test evaluated after selection",
+  "taxonomy": "Li et al. (2022) Table 1; published author-defined, provisional pending human verification",
+  "negative_results_retained": true,
+  "shots_per_class": [
+    4,
+    21,
+    42,
+    105
+  ],
+  "subset_seed": 2026,
+  "nested": true
+}

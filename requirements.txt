@@ -1,0 +1,12 @@
+# Tested on Python 3.10.20, Linux, NVIDIA L40S. CUDA wheels are platform-dependent.
+torch==2.10.0
+torchvision==0.25.0
+timm==1.0.25
+geoopt==0.5.1
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.8
+scikit-learn==1.7.2
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==6.31.0

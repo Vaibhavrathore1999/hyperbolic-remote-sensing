@@ -1,0 +1,5 @@
+Dimension,Fixed-c/Euclidean trainable parameters,Learnable-c trainable parameters
+16,13024,13025
+32,26048,26049
+64,52096,52097
+128,104192,104193

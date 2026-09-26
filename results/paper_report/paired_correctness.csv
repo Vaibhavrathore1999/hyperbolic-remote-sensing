@@ -1,0 +1,4 @@
+seed,both_correct,euclidean_only_correct,hyperbolic_only_correct,both_wrong,net_additional_correct
+0,4742,113,141,1304,28
+1,4736,120,133,1311,13
+2,4725,121,145,1309,24

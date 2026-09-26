@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "training_runs": 27,
+  "test_evaluations": 27,
+  "failures": 0,
+  "taxonomy_human_verified": false,
+  "conditions": {
+    "balanced": {
+      "training_runs": 9,
+      "test_evaluations": 9,
+      "failures": 0
+    },
+    "lowshot42": {
+      "training_runs": 9,
+      "test_evaluations": 9,
+      "failures": 0
+    },
+    "longtail50": {
+      "training_runs": 9,
+      "test_evaluations": 9,
+      "failures": 0
+    }
+  },
+  "pdfs": [
+    "scratch_learning_curves.pdf",
+    "scratch_top1.pdf"
+  ]
+}

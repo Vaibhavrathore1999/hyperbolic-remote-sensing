@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "image_training_runs": 138,
+  "existing_checkpoint_evaluations": 6,
+  "synthetic_fits": 6,
+  "failed_runs": 0,
+  "taxonomy_human_verified": false,
+  "selected": {
+    "flat": {
+      "curvature": 0.0,
+      "clip_norm": 4.0
+    },
+    "hyperbolic": {
+      "curvature": 0.01,
+      "clip_norm": 4.0
+    }
+  },
+  "pdfs": [
+    "curvature_clipping_validation.pdf",
+    "longtail_top1.pdf",
+    "lowshot_top1.pdf"
+  ],
+  "source_hashes": {
+    "hierarchy_leaf": "05eb0f6588f2cccff2eaa121ea5d9bf26396defc4c7a79440cd4685837d84f5a",
+    "hierarchy_joint": "2b40d96be3b56442e5eac75fc0489a9f91d1498e8bf6c26575eb70f8e386b757",
+    "lowshot": "0a1a1aa140bacaa3f519548fa7c3c9c3b58fac6aeffedc7f2568a97971d8fd76",
+    "ablation": "6df90b08a6e4a150b739598052173e13b4da01757446ebc48041a92a0c7d5c93",
+    "ablation_test": "f914d94c6b6f2f58ff693b77beefa643330cdfc247e74a23f3ad8a126b9951ca",
+    "longtail": "c7f4d129d48771632e570d38e92116480cc016bfbbb4cfba9bc5ce20c846538a",
+    "synthetic": "3c6e0857e787c6afa0dc67184bbf1d5c6a5d48c2d84bcf8b8efd59285b3634e9"
+  }
+}

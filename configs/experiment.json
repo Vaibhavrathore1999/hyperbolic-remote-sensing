@@ -1,0 +1,18 @@
+{
+  "dataset_root": "/home/sadia/datasets/NWPU-RESISC45",
+  "model": "vit_base_patch16_224.augreg_in1k",
+  "split_seed": 2026,
+  "seeds": [0, 1, 2],
+  "dimensions": [16, 32, 64, 128],
+  "curvatures": [0.1, 0.3, 1.0, 3.0],
+  "quick_per_class": 100,
+  "quick_epochs": 10,
+  "full_epochs": 30,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "clip_norm": 1.0,
+  "temperature": 1.0,
+  "retrieval_k": [1, 5, 10],
+  "quadruples": 10000
+}

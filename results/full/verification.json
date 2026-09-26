@@ -1,0 +1,21 @@
+{
+  "unit_tests_run": 13,
+  "unit_test_failures": 0,
+  "unit_test_errors": 0,
+  "mode": "full",
+  "feature_rows": 31500,
+  "planned_runs": 72,
+  "training_failures": 0,
+  "test_evaluation_failures": 0,
+  "checkpoint_repeatability_verified": [
+    "euclidean_d128_c1.0_s0",
+    "euclidean_d128_c1.0_s1",
+    "euclidean_d128_c1.0_s2",
+    "hyperbolic_d64_c0.1_s0",
+    "hyperbolic_d64_c0.1_s1",
+    "hyperbolic_d64_c0.1_s2"
+  ],
+  "figure_pdfs": 7,
+  "status": "passed",
+  "executed_notebook_code_cells": 15
+}

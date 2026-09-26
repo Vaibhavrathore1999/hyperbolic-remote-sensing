@@ -1,0 +1,2 @@
+model,images,features_per_image,extraction_seconds_excluding_model_setup,device,gpu,unreadable
+vit_base_patch16_224.augreg_in1k,31500,768,69.91721439547837,cuda,NVIDIA L40S,0

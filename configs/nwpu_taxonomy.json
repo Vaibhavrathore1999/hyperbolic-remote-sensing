@@ -1,0 +1,31 @@
+{
+  "status": "published_provisional_user_verification_pending",
+  "warning": "PROVISIONAL: this is the author-defined two-layer NWPU labeling in Li et al. (2022), not an original or universally standard NWPU-RESISC45 hierarchy. A human must verify Table 1 and the Iceberg-to-snowberg dataset-name normalization before paper submission.",
+  "source": {
+    "citation": "Li et al., Exploiting Hierarchical Label Information in an Attention-Embedding, Multi-Task, Multi-Grained Network for Scene Classification of Remote Sensing Imagery, Applied Sciences 12(17):8705, 2022",
+    "doi": "10.3390/app12178705",
+    "url": "https://www.mdpi.com/2076-3417/12/17/8705",
+    "location": "Table 1, hierarchical labeling of the NWPU-RESISC45 dataset"
+  },
+  "human_verified": false,
+  "allow_provisional_experiments": true,
+  "expected_non_root_levels": 2,
+  "normalizations": {"Iceberg": "snowberg"},
+  "root": "nwpu_scene",
+  "nodes": [
+    {"id":"nwpu_scene","parent":null},
+    {"id":"cultivated","parent":"nwpu_scene"},{"id":"woodland","parent":"nwpu_scene"},{"id":"grassland","parent":"nwpu_scene"},{"id":"commercial_service","parent":"nwpu_scene"},{"id":"industrial_and_mining","parent":"nwpu_scene"},{"id":"residential","parent":"nwpu_scene"},{"id":"public","parent":"nwpu_scene"},{"id":"special","parent":"nwpu_scene"},{"id":"transportation_land","parent":"nwpu_scene"},{"id":"water","parent":"nwpu_scene"},{"id":"other","parent":"nwpu_scene"},
+    {"id":"leaf_circular_farmland","parent":"cultivated"},{"id":"leaf_rectangular_farmland","parent":"cultivated"},{"id":"leaf_terrace","parent":"cultivated"},
+    {"id":"leaf_chaparral","parent":"woodland"},{"id":"leaf_forest","parent":"woodland"},{"id":"leaf_wetland","parent":"woodland"},{"id":"leaf_meadow","parent":"grassland"},{"id":"leaf_commercial_area","parent":"commercial_service"},
+    {"id":"leaf_industrial_area","parent":"industrial_and_mining"},{"id":"leaf_thermal_power_station","parent":"industrial_and_mining"},
+    {"id":"leaf_dense_residential","parent":"residential"},{"id":"leaf_medium_residential","parent":"residential"},{"id":"leaf_sparse_residential","parent":"residential"},
+    {"id":"leaf_baseball_diamond","parent":"public"},{"id":"leaf_basketball_court","parent":"public"},{"id":"leaf_golf_course","parent":"public"},{"id":"leaf_ground_track_field","parent":"public"},{"id":"leaf_mobile_home_park","parent":"public"},{"id":"leaf_runway","parent":"public"},{"id":"leaf_tennis_court","parent":"public"},{"id":"leaf_stadium","parent":"public"},
+    {"id":"leaf_church","parent":"special"},{"id":"leaf_palace","parent":"special"},{"id":"leaf_storage_tank","parent":"special"},
+    {"id":"leaf_airport","parent":"transportation_land"},{"id":"leaf_airplane","parent":"transportation_land"},{"id":"leaf_bridge","parent":"transportation_land"},{"id":"leaf_freeway","parent":"transportation_land"},{"id":"leaf_harbor","parent":"transportation_land"},{"id":"leaf_intersection","parent":"transportation_land"},{"id":"leaf_overpass","parent":"transportation_land"},{"id":"leaf_parking_lot","parent":"transportation_land"},{"id":"leaf_railway","parent":"transportation_land"},{"id":"leaf_railway_station","parent":"transportation_land"},{"id":"leaf_roundabout","parent":"transportation_land"},
+    {"id":"leaf_beach","parent":"water"},{"id":"leaf_island","parent":"water"},{"id":"leaf_lake","parent":"water"},{"id":"leaf_river","parent":"water"},{"id":"leaf_sea_ice","parent":"water"},{"id":"leaf_ship","parent":"water"},{"id":"leaf_snowberg","parent":"water"},
+    {"id":"leaf_cloud","parent":"other"},{"id":"leaf_desert","parent":"other"},{"id":"leaf_mountain","parent":"other"}
+  ],
+  "class_to_leaf": {
+    "airplane":"leaf_airplane","airport":"leaf_airport","baseball_diamond":"leaf_baseball_diamond","basketball_court":"leaf_basketball_court","beach":"leaf_beach","bridge":"leaf_bridge","chaparral":"leaf_chaparral","church":"leaf_church","circular_farmland":"leaf_circular_farmland","cloud":"leaf_cloud","commercial_area":"leaf_commercial_area","dense_residential":"leaf_dense_residential","desert":"leaf_desert","forest":"leaf_forest","freeway":"leaf_freeway","golf_course":"leaf_golf_course","ground_track_field":"leaf_ground_track_field","harbor":"leaf_harbor","industrial_area":"leaf_industrial_area","intersection":"leaf_intersection","island":"leaf_island","lake":"leaf_lake","meadow":"leaf_meadow","medium_residential":"leaf_medium_residential","mobile_home_park":"leaf_mobile_home_park","mountain":"leaf_mountain","overpass":"leaf_overpass","palace":"leaf_palace","parking_lot":"leaf_parking_lot","railway":"leaf_railway","railway_station":"leaf_railway_station","rectangular_farmland":"leaf_rectangular_farmland","river":"leaf_river","roundabout":"leaf_roundabout","runway":"leaf_runway","sea_ice":"leaf_sea_ice","ship":"leaf_ship","snowberg":"leaf_snowberg","sparse_residential":"leaf_sparse_residential","stadium":"leaf_stadium","storage_tank":"leaf_storage_tank","tennis_court":"leaf_tennis_court","terrace":"leaf_terrace","thermal_power_station":"leaf_thermal_power_station","wetland":"leaf_wetland"
+  }
+}

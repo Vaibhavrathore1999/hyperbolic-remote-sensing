@@ -1,0 +1,36 @@
+{
+  "condition": "lowshot42",
+  "cache_index_hash": "2dfa3cf6f29cb014e67d81c4d8fcd3105c92d280d5200e558e4819f5e66a7c8d",
+  "split_seed": 2026,
+  "epochs": 30,
+  "image_size": 64,
+  "batch_size": 512,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "settings": {
+    "cosine": {
+      "curvature": 0.01,
+      "clip_norm": 4.0
+    },
+    "flat": {
+      "curvature": 0.0,
+      "clip_norm": 4.0
+    },
+    "hyperbolic": {
+      "curvature": 0.01,
+      "clip_norm": 4.0
+    }
+  },
+  "learnable_inverse_temperature": true,
+  "implementation": "29dae50f5ba7e1ca20ce5f26ff5575004ebd59fb691303db2bbe49b001b438d0",
+  "train_images": 1890,
+  "val_images": 6300,
+  "test_images": 6300,
+  "hierarchy": "Li et al. (2022), author-defined and provisional pending human verification",
+  "retrieval": "test queries; deterministic train-subset gallery; exact-class relevance"
+}

@@ -1,0 +1,3 @@
+Geometry,Mean image geodesic/Euclidean radius ± seed SD,Mean coordinate norm ± seed SD,Mean dimensionless ball radius ± seed SD,Mean prototype radius ± seed SD
+euclidean,0.99999998 ± 0.00000000,0.99999998 ± 0.00000000,N/A,0.99999998 ± 0.00000000
+hyperbolic,1.99999967 ± 0.00000000,0.96794807 ± 0.00000000,0.30609206 ± 0.00000000,1.99999967 ± 0.00000001

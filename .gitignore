@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+paper/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated cache / runs
+cache/
+runs/
+
+# Matplotlib
+.mplconfig/
+
+# NumPy files
+*.npy
