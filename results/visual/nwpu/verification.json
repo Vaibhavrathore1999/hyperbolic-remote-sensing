@@ -1,0 +1,7 @@
+{
+  "status": "verified",
+  "runs": 45,
+  "splits": 5,
+  "optimization_seeds": 3,
+  "selection": "fixed selected configurations; no re-selection on replication splits"
+}

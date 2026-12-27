@@ -13,10 +13,14 @@ paper/
 # Generated cache / runs
 cache/
 runs/
-data/
+/data/
 
 # Matplotlib
 .mplconfig/
 
 # NumPy files
 *.npy
+
+# Case Study 2 outputs
+case_study2/hypcd/outputs/
+case_study2/hypcd/image_store*

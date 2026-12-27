@@ -1,0 +1,28 @@
+{
+  "feature_backbone": "vit_base_patch16_224.augreg_in1k",
+  "embedding_dimension": 128,
+  "optimization_seeds": [0, 1, 2],
+  "data_split_ids": [0, 1, 2, 3, 4],
+  "epochs": 30,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "geometries": {
+    "cosine": {"score": "normalized dot product"},
+    "flat": {"score": "-2 * Euclidean distance", "clip_norm": 4.0},
+    "hyperbolic": {"score": "negative Poincare distance", "curvature": 0.01, "clip_norm": 4.0}
+  },
+  "aid": {
+    "training_fractions": [0.2, 0.5],
+    "validation_fraction_of_training": 0.2,
+    "split_seeds": [10000, 10001, 10002, 10003, 10004]
+  },
+  "rssdivcs": {
+    "primary_protocol": 52,
+    "sensitivity_protocols": [43, 61],
+    "official_split_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "semantic_sources": ["clip", "rskg"],
+    "calibration_gamma_grid": [0.0, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0],
+    "pseudo_unseen_fraction": 0.2
+  }
+}
